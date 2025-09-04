@@ -1,0 +1,1497 @@
+{
+  "conversations": {
+    "Joshika Rep Name": [
+      {
+        "email_unique_id": "5b747859153c",
+        "sequence_number": 1,
+        "timestamp": "2025-08-01T16:35:26.924007",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "blue_sheet_data": {
+          "enquiry_quotation_review": {
+            "name_of_customer": {
+              "value": "Joshika\r\nrep name",
+              "required": true,
+              "field_name": "Name of Customer"
+            },
+            "rep_name": {
+              "value": "name",
+              "required": true,
+              "field_name": "Rep Name"
+            },
+            "enquiry_reference": {
+              "value": "",
+              "required": true,
+              "field_name": "Enquiry Reference"
+            },
+            "product_required": {
+              "value": "",
+              "required": true,
+              "field_name": "Product Required"
+            },
+            "quantity": {
+              "value": "7",
+              "required": true,
+              "field_name": "Quantity"
+            },
+            "delivery_schedule": {
+              "value": "",
+              "required": true,
+              "field_name": "Delivery Schedule"
+            },
+            "price_quoted_agreed": {
+              "value": "",
+              "required": true,
+              "field_name": "Price Quoted/Agreed"
+            }
+          },
+          "work_order_raising_review": {
+            "work_order_details": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Work Order Details"
+            },
+            "material_planning": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Material Planning"
+            },
+            "production_schedule": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Production Schedule"
+            }
+          },
+          "pre_invoice_review": {
+            "pre_invoice_raised": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Pre-Invoice Raised"
+            },
+            "payment_terms": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Payment Terms"
+            },
+            "delivery_confirmation": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Delivery Confirmation"
+            }
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      }
+    ],
+    "Joshika": [
+      {
+        "email_unique_id": "02a9e56cbd6c",
+        "sequence_number": 1,
+        "timestamp": "2025-08-01T21:51:00.089486",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "blue_sheet_data": {
+          "enquiry_quotation_review": {
+            "name_of_customer": {
+              "value": "Joshika",
+              "required": true,
+              "field_name": "Name of Customer"
+            },
+            "rep_name": {
+              "value": "XXXX",
+              "required": true,
+              "field_name": "Rep Name"
+            },
+            "enquiry_reference": {
+              "value": "",
+              "required": true,
+              "field_name": "Enquiry Reference"
+            },
+            "product_required": {
+              "value": "",
+              "required": true,
+              "field_name": "Product Required"
+            },
+            "quantity": {
+              "value": "7",
+              "required": true,
+              "field_name": "Quantity"
+            },
+            "delivery_schedule": {
+              "value": "",
+              "required": true,
+              "field_name": "Delivery Schedule"
+            },
+            "price_quoted_agreed": {
+              "value": "",
+              "required": true,
+              "field_name": "Price Quoted/Agreed"
+            },
+            "gst_number": {
+              "value": "5648907",
+              "required": true,
+              "field_name": "GST Number"
+            },
+            "phone_number": {
+              "value": "+91 78905 67432",
+              "required": true,
+              "field_name": "Phone Number"
+            }
+          },
+          "work_order_raising_review": {
+            "work_order_details": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Work Order Details"
+            },
+            "material_planning": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Material Planning"
+            },
+            "production_schedule": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Production Schedule"
+            }
+          },
+          "pre_invoice_review": {
+            "pre_invoice_raised": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Pre-Invoice Raised"
+            },
+            "payment_terms": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Payment Terms"
+            },
+            "delivery_confirmation": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Delivery Confirmation"
+            }
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "c81726e26ece",
+        "sequence_number": 2,
+        "timestamp": "2025-08-01T21:52:20.836833",
+        "subject": "Re:",
+        "sender_email": "22n226@psgtech.ac.in",
+        "blue_sheet_data": {
+          "enquiry_quotation_review": {
+            "name_of_customer": {
+              "value": "Joshika",
+              "required": true,
+              "field_name": "Name of Customer"
+            },
+            "rep_name": {
+              "value": "XXXX",
+              "required": true,
+              "field_name": "Rep Name"
+            },
+            "enquiry_reference": {
+              "value": "",
+              "required": true,
+              "field_name": "Enquiry Reference"
+            },
+            "product_required": {
+              "value": "",
+              "required": true,
+              "field_name": "Product Required"
+            },
+            "quantity": {
+              "value": "7",
+              "required": true,
+              "field_name": "Quantity"
+            },
+            "delivery_schedule": {
+              "value": "",
+              "required": true,
+              "field_name": "Delivery Schedule"
+            },
+            "price_quoted_agreed": {
+              "value": "Rs. 25,000.00",
+              "required": true,
+              "field_name": "Price Quoted/Agreed"
+            },
+            "gst_number": {
+              "value": "5648907",
+              "required": true,
+              "field_name": "GST Number"
+            },
+            "phone_number": {
+              "value": "+91 78905 67432",
+              "required": true,
+              "field_name": "Phone Number"
+            }
+          },
+          "work_order_raising_review": {
+            "work_order_details": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Work Order Details"
+            },
+            "material_planning": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Material Planning"
+            },
+            "production_schedule": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Production Schedule"
+            }
+          },
+          "pre_invoice_review": {
+            "pre_invoice_raised": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Pre-Invoice Raised"
+            },
+            "payment_terms": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Payment Terms"
+            },
+            "delivery_confirmation": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Delivery Confirmation"
+            }
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      },
+      {
+        "email_unique_id": "a84aef7504c8",
+        "sequence_number": 3,
+        "timestamp": "2025-08-03T22:22:53.222841",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "joshika",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "muthu",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "16",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "765479085432167",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Joshi": [
+      {
+        "email_unique_id": "28989eeb8fe9",
+        "sequence_number": 1,
+        "timestamp": "2025-08-02T22:43:02.493474",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "blue_sheet_data": {
+          "enquiry_quotation_review": {
+            "name_of_customer": {
+              "value": "Joshi",
+              "required": true,
+              "field_name": "Name of Customer"
+            },
+            "rep_name": {
+              "value": "XXXX",
+              "required": true,
+              "field_name": "Rep Name"
+            },
+            "enquiry_reference": {
+              "value": "",
+              "required": true,
+              "field_name": "Enquiry Reference"
+            },
+            "product_required": {
+              "value": "",
+              "required": true,
+              "field_name": "Product Required"
+            },
+            "quantity": {
+              "value": "7",
+              "required": true,
+              "field_name": "Quantity"
+            },
+            "delivery_schedule": {
+              "value": "",
+              "required": true,
+              "field_name": "Delivery Schedule"
+            },
+            "price_quoted_agreed": {
+              "value": "",
+              "required": true,
+              "field_name": "Price Quoted/Agreed"
+            },
+            "gst_number": {
+              "value": "5648907",
+              "required": true,
+              "field_name": "GST Number"
+            },
+            "phone_number": {
+              "value": "+91 78905 67432",
+              "required": true,
+              "field_name": "Phone Number"
+            }
+          },
+          "work_order_raising_review": {
+            "work_order_details": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Work Order Details"
+            },
+            "material_planning": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Material Planning"
+            },
+            "production_schedule": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Production Schedule"
+            }
+          },
+          "pre_invoice_review": {
+            "pre_invoice_raised": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Pre-Invoice Raised"
+            },
+            "payment_terms": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Payment Terms"
+            },
+            "delivery_confirmation": {
+              "status": "PENDING",
+              "required": true,
+              "field_name": "Delivery Confirmation"
+            }
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      }
+    ],
+    "Priya": [
+      {
+        "email_unique_id": "cc1ab7b68e6e",
+        "sequence_number": 1,
+        "timestamp": "2025-08-02T22:56:38.653120",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "Reference",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "Schedule : within 15 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "bde9e6913700",
+        "sequence_number": 2,
+        "timestamp": "2025-08-02T22:58:52.948564",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "Reference",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "8",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "Schedule : within 15 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "NUMBER",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Subha": [
+      {
+        "email_unique_id": "cefc97a0ecac",
+        "sequence_number": 1,
+        "timestamp": "2025-08-02T23:12:49.148584",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "subha\r\nRep. Name",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "jeny\r\nProduct Required",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ-1",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\nQuantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "24",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "within 15 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "765479085432167",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "0af5c20a8dc6",
+        "sequence_number": 2,
+        "timestamp": "2025-08-08T14:11:01.932110",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "subha",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "rithu",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ-1",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "within 15 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Priyanka": [
+      {
+        "email_unique_id": "8cdb4ccdacf9",
+        "sequence_number": 1,
+        "timestamp": "2025-08-03T22:25:11.596583",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "priyanka",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "john",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "16",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "765479085432167",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "65d66978c698",
+        "sequence_number": 2,
+        "timestamp": "2025-08-03T22:26:53.689388",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "priyanka",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "john",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ-001",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "16",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "within 15 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "765479085432167",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Rithika": [
+      {
+        "email_unique_id": "1fdf850d09ba",
+        "sequence_number": 1,
+        "timestamp": "2025-08-08T14:04:24.011366",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "rithika",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "john",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "16",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "765479085432167",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "2b6b9bce2c19",
+        "sequence_number": 2,
+        "timestamp": "2025-08-08T14:08:12.222328",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "Rithika",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "rithu",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Nithya": [
+      {
+        "email_unique_id": "e61922fdbcd9",
+        "sequence_number": 1,
+        "timestamp": "2025-08-08T14:13:17.917479",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "nithya",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "riya",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "faacf553439b",
+        "sequence_number": 2,
+        "timestamp": "2025-08-08T14:15:57.060512",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "nithya",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "riya",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      },
+      {
+        "email_unique_id": "6088e55fb9ce",
+        "sequence_number": 3,
+        "timestamp": "2025-08-08T14:18:22.351124",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "nithya\r\n  Rep. Name",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "riya\r\n  Product Required",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n  Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "890756745328907",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      },
+      {
+        "email_unique_id": "fe41ecc80f16",
+        "sequence_number": 4,
+        "timestamp": "2025-08-08T14:19:49.406762",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "nithya\r\nEnquiry Reference",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "riya\r\n  Product Required",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ907",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n  Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "20 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "890756745328907",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Sanjana": [
+      {
+        "email_unique_id": "632f3fbcd7b9",
+        "sequence_number": 1,
+        "timestamp": "2025-08-08T14:21:25.144710",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "sanjana",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "nithya",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "7742d97a548b",
+        "sequence_number": 2,
+        "timestamp": "2025-08-08T14:22:26.622670",
+        "subject": "",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "sanjana\r\nEnquiry Reference",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "nithya",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ907",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "20 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Sanj": [
+      {
+        "email_unique_id": "fd244bce6df0",
+        "sequence_number": 1,
+        "timestamp": "2025-08-22T14:12:17.667998",
+        "subject": "workorder",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "sanj",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "nit",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "506e713a048e",
+        "sequence_number": 2,
+        "timestamp": "2025-08-22T14:14:00.079385",
+        "subject": "workorder additional info",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "sanj",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "nit",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ008",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "camera\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "20",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "within 20 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "908765439807654",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ],
+    "Mittu": [
+      {
+        "email_unique_id": "8c96e8244839",
+        "sequence_number": 1,
+        "timestamp": "2025-08-22T14:18:40.579536",
+        "subject": "workorder 2",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "mittu",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "rep",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "pumps\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "40",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "3489765908345678",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": false
+      },
+      {
+        "email_unique_id": "147596f8167d",
+        "sequence_number": 2,
+        "timestamp": "2025-08-22T14:20:07.075549",
+        "subject": "workorder 2",
+        "sender_email": "22n226@psgtech.ac.in",
+        "customer_enquiry_details": {
+          "name_of_customer": {
+            "value": "mittu",
+            "required": true,
+            "field_name": "Name of the Customer"
+          },
+          "rep_name": {
+            "value": "rep",
+            "required": true,
+            "field_name": "Rep. Name"
+          },
+          "enquiry_reference": {
+            "value": "ENQ009",
+            "required": true,
+            "field_name": "Enquiry Reference"
+          },
+          "product_required": {
+            "value": "pumps\r\n   - Quantity",
+            "required": true,
+            "field_name": "Product Required"
+          },
+          "quantity": {
+            "value": "40",
+            "required": true,
+            "field_name": "Quantity"
+          },
+          "delivery_schedule": {
+            "value": "within 20 days",
+            "required": true,
+            "field_name": "Delivery Schedule"
+          },
+          "gst_number": {
+            "value": "3489765908345678",
+            "required": true,
+            "field_name": "GST Number"
+          },
+          "quotation_no_date": {
+            "value": "",
+            "required": false,
+            "field_name": "Quotation No. / Date (if referring to previous quote)"
+          },
+          "discount_expectations": {
+            "value": "",
+            "required": false,
+            "field_name": "Discount Expectations"
+          }
+        },
+        "is_reply": false,
+        "combined_with_previous": true
+      }
+    ]
+  },
+  "sequences": {
+    "Joshika Rep Name": 1,
+    "Joshika": 3,
+    "Joshi": 1,
+    "Priya": 2,
+    "Subha": 2,
+    "Priyanka": 2,
+    "Rithika": 2,
+    "Nithya": 4,
+    "Sanjana": 2,
+    "Sanj": 2,
+    "Mittu": 2
+  },
+  "processed_ids": [
+    "31726a5a6424",
+    "6088e55fb9ce",
+    "799fd252be54",
+    "65ac102d5571",
+    "506e713a048e",
+    "b095f2757505",
+    "a84aef7504c8",
+    "7e073d2ed3b3",
+    "cefc97a0ecac",
+    "632f3fbcd7b9",
+    "28989eeb8fe9",
+    "8c96e8244839",
+    "bb420782b671",
+    "faacf553439b",
+    "81031974377c",
+    "c81726e26ece",
+    "bde9e6913700",
+    "b1f4e944f57e",
+    "fe41ecc80f16",
+    "5b747859153c",
+    "02a9e56cbd6c",
+    "7742d97a548b",
+    "0af5c20a8dc6",
+    "1fdf850d09ba",
+    "2b6b9bce2c19",
+    "fd244bce6df0",
+    "e61922fdbcd9",
+    "8cdb4ccdacf9",
+    "ef91874adb73",
+    "147596f8167d",
+    "cc1ab7b68e6e",
+    "7889d619b9bf",
+    "65d66978c698"
+  ],
+  "last_updated": "2025-08-27T14:42:15.579920"
+}

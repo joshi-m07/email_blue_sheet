@@ -1,0 +1,61 @@
+{
+  "email_unique_id": "147596f8167d",
+  "customer_name": "Mittu",
+  "sequence_number": 2,
+  "email_info": {
+    "sender": "22N226 - JOSHIKA M <22n226@psgtech.ac.in>",
+    "subject": "workorder 2",
+    "date": "Fri, 22 Aug 2025 14:19:41 +0530",
+    "is_reply": false
+  },
+  "customer_enquiry_details": {
+    "name_of_customer": {
+      "value": "mittu",
+      "required": true,
+      "field_name": "Name of the Customer"
+    },
+    "rep_name": {
+      "value": "rep",
+      "required": true,
+      "field_name": "Rep. Name"
+    },
+    "enquiry_reference": {
+      "value": "ENQ009",
+      "required": true,
+      "field_name": "Enquiry Reference"
+    },
+    "product_required": {
+      "value": "pumps\r\n   - Quantity",
+      "required": true,
+      "field_name": "Product Required"
+    },
+    "quantity": {
+      "value": "40",
+      "required": true,
+      "field_name": "Quantity"
+    },
+    "delivery_schedule": {
+      "value": "within 20 days",
+      "required": true,
+      "field_name": "Delivery Schedule"
+    },
+    "gst_number": {
+      "value": "3489765908345678",
+      "required": true,
+      "field_name": "GST Number"
+    },
+    "quotation_no_date": {
+      "value": "",
+      "required": false,
+      "field_name": "Quotation No. / Date (if referring to previous quote)"
+    },
+    "discount_expectations": {
+      "value": "",
+      "required": false,
+      "field_name": "Discount Expectations"
+    }
+  },
+  "missing_information": [],
+  "combined_with_previous": true,
+  "processed_timestamp": "20250822_142007"
+}

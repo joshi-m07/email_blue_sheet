@@ -1,0 +1,11 @@
+Original text:
+customer_name: joshika,
+rep_name: yyyyy,
+enquiry_reference: 23-aug-2025,
+product_required: tool,
+quantity: 20,
+ <div dir="ltr">customer_name: joshika,<div>rep_name: yyyyy,<br>enquiry_reference: 23-aug-2025,<br>product_required: tool,<br>quantity: 20,<br>           </div></div>
+ 
+
+Cleaned text:
+customer_name: joshika, rep_name: yyyyy, enquiry_reference: 23-aug-2025, product_required: tool, quantity: 20, customer_name: joshika, rep_name: yyyyy, enquiry_reference: 23-aug-2025, product_required: tool, quantity: 20,

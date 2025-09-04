@@ -1,0 +1,11 @@
+Original text:
+name:Joshika
+rep name: XXXX
+phone number: 7890567432
+gst number: 5648907
+quantity: 7
+ <div dir="ltr">name:Joshika<div>rep name: XXXX</div><div>phone number: 7890567432</div><div>gst number: 5648907</div><div>quantity: 7</div></div>
+ 
+
+Cleaned text:
+name:joshika rep name: xxxx phone number: 7890567432 gst number: 5648907 quantity: 7 name:joshika rep name: xxxx phone number: 7890567432 gst number: 5648907 quantity: 7

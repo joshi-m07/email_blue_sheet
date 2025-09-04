@@ -1,0 +1,112 @@
+{
+  "email_unique_id": "7e073d2ed3b3",
+  "customer_name": null,
+  "sequence_number": 1,
+  "email_info": {
+    "sender": "22N226 - JOSHIKA M <22n226@psgtech.ac.in>",
+    "subject": "",
+    "date": "Fri, 1 Aug 2025 22:08:40 +0530",
+    "is_reply": false
+  },
+  "blue_sheet_data": {
+    "enquiry_quotation_review": {
+      "name_of_customer": {
+        "value": "",
+        "required": true,
+        "field_name": "Name of Customer"
+      },
+      "rep_name": {
+        "value": "",
+        "required": true,
+        "field_name": "Rep Name"
+      },
+      "enquiry_reference": {
+        "value": "",
+        "required": true,
+        "field_name": "Enquiry Reference"
+      },
+      "product_required": {
+        "value": "",
+        "required": true,
+        "field_name": "Product Required"
+      },
+      "quantity": {
+        "value": "",
+        "required": true,
+        "field_name": "Quantity"
+      },
+      "delivery_schedule": {
+        "value": "",
+        "required": true,
+        "field_name": "Delivery Schedule"
+      },
+      "price_quoted_agreed": {
+        "value": "Rs. 25,000.00",
+        "required": true,
+        "field_name": "Price Quoted/Agreed"
+      },
+      "gst_number": {
+        "value": "",
+        "required": true,
+        "field_name": "GST Number"
+      },
+      "phone_number": {
+        "value": "",
+        "required": true,
+        "field_name": "Phone Number"
+      }
+    },
+    "work_order_raising_review": {
+      "work_order_details": {
+        "status": "PENDING",
+        "required": true,
+        "field_name": "Work Order Details"
+      },
+      "material_planning": {
+        "status": "PENDING",
+        "required": true,
+        "field_name": "Material Planning"
+      },
+      "production_schedule": {
+        "status": "PENDING",
+        "required": true,
+        "field_name": "Production Schedule"
+      }
+    },
+    "pre_invoice_review": {
+      "pre_invoice_raised": {
+        "status": "PENDING",
+        "required": true,
+        "field_name": "Pre-Invoice Raised"
+      },
+      "payment_terms": {
+        "status": "PENDING",
+        "required": true,
+        "field_name": "Payment Terms"
+      },
+      "delivery_confirmation": {
+        "status": "PENDING",
+        "required": true,
+        "field_name": "Delivery Confirmation"
+      }
+    }
+  },
+  "missing_information": [
+    "Name of Customer",
+    "Rep Name",
+    "Enquiry Reference",
+    "Product Required",
+    "Quantity",
+    "Delivery Schedule",
+    "GST Number",
+    "Phone Number",
+    "Work Order Details",
+    "Material Planning",
+    "Production Schedule",
+    "Pre-Invoice Raised",
+    "Payment Terms",
+    "Delivery Confirmation"
+  ],
+  "combined_with_previous": false,
+  "processed_timestamp": "20250801_221000"
+}

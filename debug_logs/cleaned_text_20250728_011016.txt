@@ -1,0 +1,7 @@
+Original text:
+[image: image.png]
+ <div dir="ltr"><img src="cid:ii_mdm32axd0" alt="image.png" width="426" height="222"><br></div>
+ order
+
+Cleaned text:
+image: image.png  order

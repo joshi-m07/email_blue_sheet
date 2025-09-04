@@ -1,0 +1,61 @@
+{
+  "email_unique_id": "cefc97a0ecac",
+  "customer_name": "Subha",
+  "sequence_number": 1,
+  "email_info": {
+    "sender": "22N226 - JOSHIKA M <22n226@psgtech.ac.in>",
+    "subject": "",
+    "date": "Sat, 2 Aug 2025 23:12:22 +0530",
+    "is_reply": false
+  },
+  "customer_enquiry_details": {
+    "name_of_customer": {
+      "value": "subha\r\nRep. Name",
+      "required": true,
+      "field_name": "Name of the Customer"
+    },
+    "rep_name": {
+      "value": "jeny\r\nProduct Required",
+      "required": true,
+      "field_name": "Rep. Name"
+    },
+    "enquiry_reference": {
+      "value": "ENQ-1",
+      "required": true,
+      "field_name": "Enquiry Reference"
+    },
+    "product_required": {
+      "value": "camera\r\nQuantity",
+      "required": true,
+      "field_name": "Product Required"
+    },
+    "quantity": {
+      "value": "24",
+      "required": true,
+      "field_name": "Quantity"
+    },
+    "delivery_schedule": {
+      "value": "within 15 days",
+      "required": true,
+      "field_name": "Delivery Schedule"
+    },
+    "gst_number": {
+      "value": "765479085432167",
+      "required": true,
+      "field_name": "GST Number"
+    },
+    "quotation_no_date": {
+      "value": "",
+      "required": false,
+      "field_name": "Quotation No. / Date (if referring to previous quote)"
+    },
+    "discount_expectations": {
+      "value": "",
+      "required": false,
+      "field_name": "Discount Expectations"
+    }
+  },
+  "missing_information": [],
+  "combined_with_previous": false,
+  "processed_timestamp": "20250802_231249"
+}

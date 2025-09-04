@@ -1,0 +1,10 @@
+Original text:
+name:joshika
+rep name: yyyy
+gst number: 876544088
+quantity: 22
+ <div dir="ltr">name:joshika<br>rep name: yyyy<div>gst number: 876544088</div><div>quantity: 22</div></div>
+ purchase order
+
+Cleaned text:
+name:joshika rep name: yyyy gst number: 876544088 quantity: 22 name:joshika rep name: yyyy gst number: 876544088 quantity: 22 purchase order

@@ -1,0 +1,69 @@
+{
+  "email_unique_id": "7889d619b9bf",
+  "customer_name": null,
+  "sequence_number": 1,
+  "email_info": {
+    "sender": "LinkedIn <updates-noreply@linkedin.com>",
+    "subject": "Shahid Ansari recently posted",
+    "date": "Fri, 8 Aug 2025 05:04:59 +0000 (UTC)",
+    "is_reply": false
+  },
+  "customer_enquiry_details": {
+    "name_of_customer": {
+      "value": "",
+      "required": true,
+      "field_name": "Name of the Customer"
+    },
+    "rep_name": {
+      "value": "",
+      "required": true,
+      "field_name": "Rep. Name"
+    },
+    "enquiry_reference": {
+      "value": "",
+      "required": true,
+      "field_name": "Enquiry Reference"
+    },
+    "product_required": {
+      "value": "",
+      "required": true,
+      "field_name": "Product Required"
+    },
+    "quantity": {
+      "value": "",
+      "required": true,
+      "field_name": "Quantity"
+    },
+    "delivery_schedule": {
+      "value": "",
+      "required": true,
+      "field_name": "Delivery Schedule"
+    },
+    "gst_number": {
+      "value": "",
+      "required": true,
+      "field_name": "GST Number"
+    },
+    "quotation_no_date": {
+      "value": "",
+      "required": false,
+      "field_name": "Quotation No. / Date (if referring to previous quote)"
+    },
+    "discount_expectations": {
+      "value": "",
+      "required": false,
+      "field_name": "Discount Expectations"
+    }
+  },
+  "missing_information": [
+    "Name of the Customer",
+    "Rep. Name",
+    "Enquiry Reference",
+    "Product Required",
+    "Quantity",
+    "Delivery Schedule",
+    "GST Number"
+  ],
+  "combined_with_previous": false,
+  "processed_timestamp": "20250808_140243"
+}

@@ -1,0 +1,230 @@
+{
+  "email_info": {
+    "sender": "22N226 - JOSHIKA M <22n226@psgtech.ac.in>",
+    "subject": "order",
+    "date": "Mon, 28 Jul 2025 01:12:34 +0530"
+  },
+  "blue_sheet_data": {
+    "enquiry_quotation_review": {
+      "name_of_customer": {
+        "required": true,
+        "value": ""
+      },
+      "rep_name": {
+        "required": true,
+        "value": ""
+      },
+      "enquiry_reference": {
+        "required": true,
+        "value": ""
+      },
+      "product_required": {
+        "required": true,
+        "value": ""
+      },
+      "quantity": {
+        "required": true,
+        "value": ""
+      },
+      "delivery_schedule": {
+        "required": true,
+        "value": ""
+      },
+      "quotation_no_date": {
+        "required": true,
+        "value": ""
+      },
+      "price_quoted_agreed": {
+        "required": true,
+        "value": ""
+      },
+      "discount": {
+        "required": false,
+        "value": ""
+      },
+      "communication_details": {
+        "required": false,
+        "value": ""
+      }
+    },
+    "work_order_raising_review": {
+      "qtn_reference": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "quantity_as_per_po": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "delivery_schedule_priority": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "customer_product_requirement": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "order_vs_pl_discount": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "stock_in_hand": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "product_application_requirements": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "trial_required": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "order_acceptance": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "old_outstanding": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "payment_terms": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "tax_cgst_sgst": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "pf_charges": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "gst_number": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      }
+    },
+    "pre_invoice_review": {
+      "invoicing_address": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "statutory_requirements": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "mode_of_packing": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "mode_of_despatch": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "despatch_to_customer": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "liquidated_damages": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "resolution_communication": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      },
+      "commission_details": {
+        "required": true,
+        "status": "PENDING",
+        "remarks": ""
+      }
+    },
+    "review_signatures": {
+      "marketing": {
+        "required": true,
+        "value": ""
+      },
+      "accounts": {
+        "required": true,
+        "value": ""
+      },
+      "despatch": {
+        "required": true,
+        "value": ""
+      },
+      "admin": {
+        "required": true,
+        "value": ""
+      },
+      "md": {
+        "required": true,
+        "value": ""
+      },
+      "date": {
+        "required": true,
+        "value": ""
+      }
+    }
+  },
+  "missing_information": [
+    "Enquiry Review: Name Of Customer",
+    "Enquiry Review: Rep Name",
+    "Enquiry Review: Enquiry Reference",
+    "Enquiry Review: Product Required",
+    "Enquiry Review: Quantity",
+    "Enquiry Review: Delivery Schedule",
+    "Enquiry Review: Quotation No Date",
+    "Enquiry Review: Price Quoted Agreed",
+    "Work Order Review: Qtn Reference",
+    "Work Order Review: Quantity As Per Po",
+    "Work Order Review: Delivery Schedule Priority",
+    "Work Order Review: Customer Product Requirement",
+    "Work Order Review: Order Vs Pl Discount",
+    "Work Order Review: Stock In Hand",
+    "Work Order Review: Product Application Requirements",
+    "Work Order Review: Trial Required",
+    "Work Order Review: Order Acceptance",
+    "Work Order Review: Old Outstanding",
+    "Work Order Review: Payment Terms",
+    "Work Order Review: Tax Cgst Sgst",
+    "Work Order Review: Pf Charges",
+    "Work Order Review: Gst Number",
+    "Pre-Invoice Review: Invoicing Address",
+    "Pre-Invoice Review: Statutory Requirements",
+    "Pre-Invoice Review: Mode Of Packing",
+    "Pre-Invoice Review: Mode Of Despatch",
+    "Pre-Invoice Review: Despatch To Customer",
+    "Pre-Invoice Review: Liquidated Damages",
+    "Pre-Invoice Review: Resolution Communication",
+    "Pre-Invoice Review: Commission Details",
+    "Review Signatures: Marketing",
+    "Review Signatures: Accounts",
+    "Review Signatures: Despatch",
+    "Review Signatures: Admin",
+    "Review Signatures: Md",
+    "Review Signatures: Date"
+  ],
+  "processed_timestamp": "20250728_011313"
+}
